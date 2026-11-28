@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promoções | SnapBite</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <script src="js/skeleton.js"></script>
+  
+  <main>
+    <section class="promo-hero-dark">
+      <div class="promo-hero-inner">
+        <span class="eyebrow">Aproveite antes que acabe</span>
+        <h1>Promoções de hoje</h1>
+        <p>Ofertas especiais pra galera do SENAI. Válidas enquanto durar o estoque.</p>
+      </div>
+    </section>
+
+    <div class="promos-wrap">
+      <div class="promo-destaque">
+        <div class="promo-big">
+          <div>
+            <span class="tag tag-t">⏰ Oferta relâmpago</span>
+            <h2>Combo Wrap Light<br>com 26% off</h2>
+            <p>Só hoje! O combo mais pedido da lanchonete pelo menor preço da semana.</p>
+          </div>
+          <div class="countdown-row" id="promo-countdown">
+            <div class="cd-box"><div class="cd-n" id="cd-horas">06</div><div class="cd-l">horas</div></div>
+            <div class="cd-box"><div class="cd-n" id="cd-min">30</div><div class="cd-l">min</div></div>
+            <div class="cd-box"><div class="cd-n" id="cd-seg">00</div><div class="cd-l">seg</div></div>
+          </div>
+          <button class="btn-primary" onclick="adicionarAoCarrinho({id:'combo1',nome:'Combo Estudante',preco:18.50,emoji:'🍔',desc:'Burguer + Batata + Refri'})">Aproveitar · R$ 15,90</button>
+          <div class="bg-deco">🍔</div>
+        </div>
+        <div class="promo-side">
+          <div class="promo-mini">
+            <div><span class="tag tag-o" style="font-size:0.65rem">Novidade</span><h3>Suco + Tapioca</h3><p>Combinação saudável e saborosa do dia.</p></div>
+            <button class="btn-secondary" onclick="adicionarAoCarrinho({id:'promo2',nome:'Wrap + Suco',preco:15.90,emoji:'🌮',desc:'Wrap + Suco Natural'})">R$ 15,90 <span style="text-decoration:line-through;opacity:0.5;font-size:0.8rem">R$ 18,00</span></button>
+          </div>
+          <div class="promo-mini">
+            <div><span class="tag tag-m" style="font-size:0.65rem">Manhã</span><h3>Café Completo</h3><p>Misto + Suco + Bolo. Só até as 08:30h!</p></div>
+            <button class="btn-secondary" onclick="adicionarAoCarrinho({id:'promo3',nome:'Café da Manhã',preco:12.00,emoji:'☕',desc:'Misto + Suco + Bolo'})">R$ 15,00 <span style="text-decoration:line-through;opacity:0.5;font-size:0.8rem">R$ 19,99</span></button>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="promos-lista" style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;margin-bottom:24px">Mais ofertas</h2>
+      <div class="promos-grid">
+        <div class="prod-card">
+          <div class="prod-img">
+              <span class="badge-desconto">20% OFF</span>
+              <img src="https://vovozitareceitas.com/wp-content/uploads/2022/09/donuts-recheado-dts.jpg" alt="Dunots Recheados">
+          </div>
+      
+          <div class="prod-body">
+              <h3 class="prod-nome">Donuts Recheados</h3>
+      
+              <p class="prod-desc">
+                  Peça 2 e leve 4. Sabores variados.
+              </p>
+      
+              <div class="prod-foot">
+                <div>
+                  <span class="prod-preco">R$ 8,00</span><br>
+                  <small class="preco-antigo">
+                      R$ 10,00
+                  </small>
+                </div>
+
+                  <button class="btn-add">+</button>
+              </div>
+          </div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+            <span class="badge-desconto">15% OFF</span>
+            <img src="https://img.freepik.com/fotos-premium/tres-copos-de-milkshake-de-sabores-variados-milkshake-de-chocolate-baunilha-e-morango_434193-9.jpg?w=740" alt="Milk Shake do Dia">
+        </div>
+    
+        <div class="prod-body">
+            <h3 class="prod-nome">Milk Shake do Dia</h3>
+    
+            <div class="prod-desc">
+                Sabor surpresa do dia, sempre cremoso.
+            </div>
+            <div class="prod-foot">
+              <div>
+                <span class="prod-preco">R$ 12,75</span><br>
+                <small class="preco-antigo">
+                  R$ 15,00
+                </small>
+              </div>
+    
+                <button class="btn-add">+</button>
+            </div>
+        </div>
+    </div>
+    
+    <div style="
+    background:linear-gradient(135deg,#1B237E,#283593);
+    border-radius:24px;
+    padding:32px;
+    text-align:center;
+    margin-top:0;
+    position:relative;
+    overflow:hidden;">
+
+      <div style="
+      font-size:4rem;
+      margin-bottom:0;">
+        🎟️
+      </div>
+
+      <span style="
+      background:rgba(255,255,255,0.15);
+      color:white;
+      padding:6px 12px;
+      border-radius:999px;
+      font-size:.8rem;">
+        CUPOM EXCLUSIVO
+      </span>
+
+      <h2 style="
+      font-family:'Playfair Display',serif;
+      font-size:2rem;
+      color:#fff;
+      font-weight:900;
+      margin:15px 0 10px;">
+        SNAP10
+      </h2>
+
+      <p style="
+      color:rgba(255,255,255,.85);
+      margin-bottom:20px;">
+        Use este cupom e ganhe
+        <strong>10% OFF</strong>
+        no seu pedido.
+      </p>
+
+      <div style="
+      background:rgba(255,255,255,.12);
+      padding:12px;
+      border-radius:12px;
+      margin-bottom:20px;
+      color:white;
+      font-weight:600;">
+        Válido por tempo limitado ⏰
+      </div>
+
+      <a href="carrinho.html">
+        <button class="btn-primary">
+          Usar Cupom →
+        </button>
+      </a>
+
+    </div>
+
+  </div> <!-- fecha .promos-grid -->
+</div> <!-- fecha .promos-wrap -->
+
+</main>
+
+<script src="js/components.js"></script>
+<script src="js/app.js"></script>
+<script type="module" src="backend/firebase-auth.js"></script>
+
+</body>
+</html>
